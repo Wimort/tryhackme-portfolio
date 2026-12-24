@@ -2,7 +2,7 @@ import './App.css'
 
 function App() {
   const stats = [
-    { value: '1', label: 'Rooms completed', detail: 'Documented here' },
+    { value: '2', label: 'Rooms completed', detail: 'Documented here' },
     { value: '—', label: 'Rooms in progress', detail: 'Not provided' },
     { value: '—', label: 'Badges earned', detail: 'Not provided' },
   ]
@@ -14,6 +14,13 @@ function App() {
       status: 'Completed',
       accent: 'green',
       url: 'https://tryhackme.com/room/offensivesecurityintrokKx12',
+    },
+    {
+      title: 'Defensive Security Intro',
+      category: 'Defensive security',
+      status: 'Completed',
+      accent: 'cyan',
+      url: 'https://tryhackme.com/room/defensivesecurityintroexp',
     },
   ]
 
@@ -82,7 +89,7 @@ function App() {
         <div className="section-heading">
           <div>
             <p className="eyebrow"><span /> Learning paths</p>
-            <h2>Completed room</h2>
+            <h2>Completed rooms</h2>
           </div>
           <p>A record of the completed TryHackMe rooms shared so far.</p>
         </div>
