@@ -48,7 +48,7 @@ function App() {
           </div>
           <div className="terminal-body">
             <p><span>$</span> whoami</p>
-            <strong>wimort</strong>
+            <strong>mortonwill49</strong>
             <p><span>$</span> status --learning</p>
             <div className="status-line"><i /> ready_to_learn</div>
           </div>
@@ -102,9 +102,14 @@ function App() {
           <p className="eyebrow"><span /> Open to connect</p>
           <h2>Let&apos;s talk cybersecurity.</h2>
         </div>
-        <a className="button button-primary" href="https://github.com/Wimort" target="_blank" rel="noreferrer">
-          GitHub profile <span>↗</span>
-        </a>
+        <div className="connect-links">
+          <a className="button button-secondary" href="https://tryhackme.com/p/mortonwill49" target="_blank" rel="noreferrer">
+            TryHackMe profile <span>↗</span>
+          </a>
+          <a className="button button-primary" href="https://github.com/Wimort" target="_blank" rel="noreferrer">
+            GitHub profile <span>↗</span>
+          </a>
+        </div>
       </section>
     </main>
   )
