@@ -15,3 +15,10 @@ npm run dev
 npm run build
 npm run preview
 ```
+
+## Publishing
+
+The GitHub Actions workflow deploys the site to GitHub Pages whenever changes are pushed to `main`.
+After GitHub Pages is enabled for the repository, the site is available at:
+
+https://wimort.github.io/tryhackme-portfolio/
