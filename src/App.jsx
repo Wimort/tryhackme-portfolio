@@ -2,15 +2,19 @@ import './App.css'
 
 function App() {
   const stats = [
-    { value: '0', label: 'Rooms completed', detail: 'Keep learning' },
-    { value: '0', label: 'Rooms in progress', detail: 'Active tracks' },
-    { value: '0', label: 'Badges earned', detail: 'Milestones' },
+    { value: '1', label: 'Rooms completed', detail: 'Documented here' },
+    { value: '—', label: 'Rooms in progress', detail: 'Not provided' },
+    { value: '—', label: 'Badges earned', detail: 'Not provided' },
   ]
 
   const rooms = [
-    { title: 'Pre Security', category: 'Foundations', status: 'Planned', accent: 'cyan' },
-    { title: 'Jr Penetration Tester', category: 'Pentesting', status: 'Planned', accent: 'violet' },
-    { title: 'Web Fundamentals', category: 'Web security', status: 'Planned', accent: 'green' },
+    {
+      title: 'Offensive Security Intro',
+      category: 'Offensive security',
+      status: 'Completed',
+      accent: 'green',
+      url: 'https://tryhackme.com/room/offensivesecurityintrokKx12',
+    },
   ]
 
   return (
@@ -78,9 +82,9 @@ function App() {
         <div className="section-heading">
           <div>
             <p className="eyebrow"><span /> Learning paths</p>
-            <h2>Current roadmap</h2>
+            <h2>Completed room</h2>
           </div>
-          <p>Replace these placeholders with rooms you complete.</p>
+          <p>A record of the completed TryHackMe rooms shared so far.</p>
         </div>
         <div className="room-grid">
           {rooms.map((room) => (
@@ -91,7 +95,7 @@ function App() {
                 <span className="status"><i /> {room.status}</span>
               </div>
               <h3>{room.title}</h3>
-              <a href="https://tryhackme.com" target="_blank" rel="noreferrer">View on TryHackMe <span>↗</span></a>
+              <a href={room.url} target="_blank" rel="noreferrer">View on TryHackMe <span>↗</span></a>
             </article>
           ))}
         </div>
